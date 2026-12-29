@@ -1,25 +1,99 @@
-# datacolab_entry_task_assignment
-the task assignment for datacolab company, description will be in readme.md file in the repository
+# BookVision — Book Summary Intelligence & Visual Generation
 
-Objective: Create a Python script or notebook that combines NLP, Computer Vision, Machine Learning, and Data Visualization to analyze and understand a dataset of book summaries. This involves cleaning the data, exploring its characteristics through EDA, shortening the summaries, and transforming them into images.
+An end-to-end AI and data analysis project that explores book summaries through exploratory data analysis, natural language processing, and text-to-image generation.
 
-Requirements:
+## Overview
 
-1. Data Preprocessing and EDA:
-   - Clean the data by handling missing values.
-   - Explore the dataset to understand its characteristics.
+BookVision brings together multiple areas of artificial intelligence to transform textual book summaries into visual representations.
 
-2. NLP Component:
-   - Condense the book summaries to make them shorter.
+The project focuses on analyzing book-summary data, preprocessing and cleaning text, generating concise summaries, and using text-to-image models to create corresponding visual content.
 
-3. Computer Vision Component:
-   - Convert the condensed text summaries into images using a Text-to-Image model.
+## Pipeline
 
-Output:
-The script should provide:
-- The condensed text summaries.
-- The converted images.
-- The findings from the exploratory data analysis.
+The project is organized around the following stages:
 
-Data:
-will be in the repository
+### 1. Data Preprocessing & Exploratory Data Analysis
+- Inspect and explore the book-summary dataset.
+- Identify and handle missing values.
+- Analyze dataset characteristics and summary distributions.
+- Visualize relevant findings.
+
+### 2. Natural Language Processing
+- Process and clean textual summaries.
+- Generate shorter, condensed versions of book summaries.
+- Prepare the resulting text for visual generation.
+
+### 3. Text-to-Image Generation
+- Transform condensed book summaries into visual representations.
+- Use text-to-image models to generate images from textual descriptions.
+
+## Project Structure
+
+```text
+BookVision/
+├── data/
+│   └── datacolab_dataset/
+├── notebooks/
+├── results/
+├── src/
+├── Dockerfile
+├── docker-compose.yaml
+├── requirements.txt
+└── README.md
+```
+
+## Technologies
+
+- Python
+- Natural Language Processing
+- Machine Learning
+- Computer Vision
+- Data Visualization
+- Text-to-Image Generation
+- Docker
+
+See `requirements.txt` for the Python dependencies.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/m-amirpour/bookvision.git
+cd bookvision
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+Explore the notebooks in the `notebooks/` directory and the implementation in `src/`.
+
+For containerized execution, the repository also includes a `Dockerfile` and `docker-compose.yaml`.
+
+Refer to the project scripts and notebooks for the available execution workflows.
+
+## Project Goals
+
+- Apply NLP techniques to real-world textual data.
+- Explore and visualize dataset characteristics.
+- Connect language processing with computer vision.
+- Experiment with text-to-image generation.
+- Build a reproducible, modular AI workflow.
+
+## Author
+Muhammad Mahdi Amirpour
+**Amir**
+
+[GitHub Profile](https://github.com/m-amirpour)
